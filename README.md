@@ -24,7 +24,7 @@ chmod +x server.sh
 
 ## Uso
 
-Iniciar o servidor na porta padrão (`8080`):
+Iniciar o servidor na porta padrão:
 
 ```bash
 ./server.sh
@@ -37,7 +37,3 @@ Iniciar o servidor em uma porta personalizada (ex: `8000`):
 ./server.sh 8000
 
 ```
-
-### Opções
-
-* `porta` — Porta TCP para o servidor HTTP (opcional; padrão: `8080`)
