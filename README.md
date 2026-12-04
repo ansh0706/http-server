@@ -1,6 +1,6 @@
 # http-server
 
-Script em Bash para iniciar rapidamente um servidor HTTP local servindo o diretório atual, pasta, IP local, porta e URL de acesso no terminal.
+Script em Bash para subir um servidor HTTP local no diretório atual ou escolhido pelo terminal.
 
 Funciona em sistemas Linux com Bash e Python 3.
 
