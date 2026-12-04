@@ -11,7 +11,7 @@ Não requer dependências externas — utiliza apenas ferramentas padrão do sis
 Dê permissão de execução ao script:
 
 ```bash
-chmod +x servidor.sh
+chmod +x server.sh
 
 ```
 
@@ -27,14 +27,14 @@ chmod +x servidor.sh
 Iniciar o servidor na porta padrão (`8080`):
 
 ```bash
-./servidor.sh
+./server.sh
 
 ```
 
 Iniciar o servidor em uma porta personalizada (ex: `8000`):
 
 ```bash
-./servidor.sh 8000
+./server.sh 8000
 
 ```
 
