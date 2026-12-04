@@ -2,7 +2,7 @@
 
 Script em Bash para subir um servidor HTTP local no diretório atual ou escolhido pelo terminal.
 
-Funciona em sistemas Linux com Bash e Python 3.
+Funciona em sistemas Linux com Bash.
 
 ## Instalação
 
